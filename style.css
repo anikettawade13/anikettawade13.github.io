@@ -64,7 +64,15 @@ a {
   justify-content: space-between;
   align-items: center;
 }
+li{
+  list-style: none;
+}
 
+.Nav_ele{
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 1rem;
+}
 .logo {
   font-family: 'Lobster', cursive;
   font-size: 1.8rem;
@@ -458,3 +466,4 @@ FOOTER
     text-align: center;
   }
 }
+
